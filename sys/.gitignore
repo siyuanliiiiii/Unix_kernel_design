@@ -1,0 +1,14 @@
+tests/test_fork_preempt.c
+tests/test_fork_preempt.h
+tests/test_pipe.c
+tests/test_pipe.h
+tests/test_trap.c
+tests/test_trap.h
+.nfs*
+tests/test_fork_preempt.c
+tests/test_fork_preempt.h
+tests/test_pipe.c
+tests/test_pipe.h
+tests/test_trap.c
+tests/test_trap.h
+.nfs*
